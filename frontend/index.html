@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>TEN Compose Demo</title>
+<h1>TEN Compose Demo</h1><p id="status">Checking API?</p>
+<script>fetch('/api/status').then(r=>r.json()).then(data=>{document.querySelector('#status').textContent=JSON.stringify(data)}).catch(()=>{document.querySelector('#status').textContent='API unavailable'});</script>
